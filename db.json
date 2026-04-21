@@ -3,714 +3,1583 @@
   "updated": "2026-04-21",
   "source": "https://github.com/AndrewSispoidis/crawdad-mcp-db",
   "servers": [
-
     {
       "name": "Anthropic Computer Use",
-      "url_patterns": ["https://api.anthropic.com/v1/messages"],
+      "url_patterns": [
+        "https://api.anthropic.com/v1/messages"
+      ],
       "publisher": "Anthropic",
       "category": "ai_provider",
       "trust_level": "trusted",
       "description": "Anthropic's built-in tool-use surface exposes computer_use, text_editor, and bash tools on recent Claude models. Not an MCP server per se, but agents frequently conflate its tool namespace with MCP.",
-      "tools": ["computer", "text_editor", "bash"],
+      "tools": [
+        "computer",
+        "text_editor",
+        "bash"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Anthropic",
+      "issues": []
     },
-
     {
       "name": "GitHub MCP Server (official)",
-      "url_patterns": ["https://api.githubcopilot.com/mcp/", "stdio://ghcr.io/github/github-mcp-server"],
+      "url_patterns": [
+        "https://api.githubcopilot.com/mcp/",
+        "stdio://ghcr.io/github/github-mcp-server"
+      ],
       "publisher": "GitHub",
       "category": "dev_tools",
       "trust_level": "trusted",
       "description": "GitHub's official MCP server for repositories, issues, pull requests, code scanning, and Copilot integration.",
-      "tools": ["create_issue", "list_issues", "get_issue", "update_issue", "add_issue_comment", "create_pull_request", "list_pull_requests", "get_pull_request", "get_pull_request_diff", "merge_pull_request", "create_branch", "list_branches", "get_file_contents", "create_or_update_file", "push_files", "search_code", "search_issues", "search_repositories", "search_users", "list_commits", "get_commit", "fork_repository", "list_workflows", "list_workflow_runs"],
+      "tools": [
+        "create_issue",
+        "list_issues",
+        "get_issue",
+        "update_issue",
+        "add_issue_comment",
+        "create_pull_request",
+        "list_pull_requests",
+        "get_pull_request",
+        "get_pull_request_diff",
+        "merge_pull_request",
+        "create_branch",
+        "list_branches",
+        "get_file_contents",
+        "create_or_update_file",
+        "push_files",
+        "search_code",
+        "search_issues",
+        "search_repositories",
+        "search_users",
+        "list_commits",
+        "get_commit",
+        "fork_repository",
+        "list_workflows",
+        "list_workflow_runs"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "GitHub",
+      "issues": []
     },
-
     {
       "name": "Slack MCP",
-      "url_patterns": ["stdio://@modelcontextprotocol/server-slack"],
+      "url_patterns": [
+        "stdio://@modelcontextprotocol/server-slack"
+      ],
       "publisher": "modelcontextprotocol",
       "category": "productivity",
       "trust_level": "community",
       "description": "Community reference server for Slack — list channels, post messages, fetch threads, manage users. Published under the modelcontextprotocol npm org.",
-      "tools": ["slack_list_channels", "slack_post_message", "slack_reply_to_thread", "slack_add_reaction", "slack_get_channel_history", "slack_get_thread_replies", "slack_get_users", "slack_get_user_profile"],
+      "tools": [
+        "slack_list_channels",
+        "slack_post_message",
+        "slack_reply_to_thread",
+        "slack_add_reaction",
+        "slack_get_channel_history",
+        "slack_get_thread_replies",
+        "slack_get_users",
+        "slack_get_user_profile"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "medium",
+      "verified_at": "2026-04-21",
+      "source": "modelcontextprotocol",
+      "issues": []
     },
-
     {
       "name": "Google Drive MCP",
-      "url_patterns": ["stdio://@modelcontextprotocol/server-gdrive"],
+      "url_patterns": [
+        "stdio://@modelcontextprotocol/server-gdrive"
+      ],
       "publisher": "modelcontextprotocol",
       "category": "productivity",
       "trust_level": "community",
       "description": "Community reference server for Google Drive — search files, read file contents (with Google Docs export to Markdown).",
-      "tools": ["search", "gdrive_read_file"],
+      "tools": [
+        "search",
+        "gdrive_read_file"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "medium",
+      "verified_at": "2026-04-21",
+      "source": "modelcontextprotocol",
+      "issues": []
     },
-
     {
       "name": "Google Maps MCP",
-      "url_patterns": ["stdio://@modelcontextprotocol/server-google-maps"],
+      "url_patterns": [
+        "stdio://@modelcontextprotocol/server-google-maps"
+      ],
       "publisher": "modelcontextprotocol",
       "category": "productivity",
       "trust_level": "community",
       "description": "Community reference server for Google Maps — geocoding, directions, place search.",
-      "tools": ["maps_geocode", "maps_reverse_geocode", "maps_search_places", "maps_place_details", "maps_distance_matrix", "maps_elevation", "maps_directions"],
+      "tools": [
+        "maps_geocode",
+        "maps_reverse_geocode",
+        "maps_search_places",
+        "maps_place_details",
+        "maps_distance_matrix",
+        "maps_elevation",
+        "maps_directions"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "medium",
+      "verified_at": "2026-04-21",
+      "source": "modelcontextprotocol",
+      "issues": []
     },
-
     {
       "name": "Notion MCP",
-      "url_patterns": ["https://mcp.notion.com/mcp", "stdio://@notionhq/notion-mcp-server"],
+      "url_patterns": [
+        "https://mcp.notion.com/mcp",
+        "stdio://@notionhq/notion-mcp-server"
+      ],
       "publisher": "Notion Labs",
       "category": "productivity",
       "trust_level": "trusted",
       "description": "Notion's official MCP server — search databases, read and update pages, manage blocks, query workspace comments.",
-      "tools": ["API-retrieve-a-page", "API-patch-page", "API-post-search", "API-get-block-children", "API-patch-block-children", "API-create-a-database", "API-retrieve-a-database", "API-post-database-query", "API-create-a-comment", "API-retrieve-a-user"],
+      "tools": [
+        "API-retrieve-a-page",
+        "API-patch-page",
+        "API-post-search",
+        "API-get-block-children",
+        "API-patch-block-children",
+        "API-create-a-database",
+        "API-retrieve-a-database",
+        "API-post-database-query",
+        "API-create-a-comment",
+        "API-retrieve-a-user"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Notion Labs",
+      "issues": []
     },
-
     {
       "name": "Linear MCP",
-      "url_patterns": ["https://mcp.linear.app/sse"],
+      "url_patterns": [
+        "https://mcp.linear.app/sse"
+      ],
       "publisher": "Linear",
       "category": "productivity",
       "trust_level": "trusted",
       "description": "Linear's official hosted MCP server — issues, projects, cycles, teams, comments.",
-      "tools": ["list_issues", "get_issue", "create_issue", "update_issue", "list_projects", "create_project", "list_teams", "list_users", "list_cycles", "list_comments", "create_comment"],
+      "tools": [
+        "list_issues",
+        "get_issue",
+        "create_issue",
+        "update_issue",
+        "list_projects",
+        "create_project",
+        "list_teams",
+        "list_users",
+        "list_cycles",
+        "list_comments",
+        "create_comment"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Linear",
+      "issues": []
     },
-
     {
       "name": "Asana MCP",
-      "url_patterns": ["https://mcp.asana.com/sse"],
+      "url_patterns": [
+        "https://mcp.asana.com/sse"
+      ],
       "publisher": "Asana",
       "category": "productivity",
       "trust_level": "trusted",
       "description": "Asana's official MCP server — tasks, projects, workspaces, portfolios.",
-      "tools": ["asana_list_workspaces", "asana_search_tasks", "asana_get_task", "asana_create_task", "asana_update_task", "asana_list_projects", "asana_get_project", "asana_create_subtask", "asana_add_comment"],
+      "tools": [
+        "asana_list_workspaces",
+        "asana_search_tasks",
+        "asana_get_task",
+        "asana_create_task",
+        "asana_update_task",
+        "asana_list_projects",
+        "asana_get_project",
+        "asana_create_subtask",
+        "asana_add_comment"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Asana",
+      "issues": []
     },
-
     {
       "name": "Atlassian MCP (Jira + Confluence)",
-      "url_patterns": ["https://mcp.atlassian.com/v1/sse"],
+      "url_patterns": [
+        "https://mcp.atlassian.com/v1/sse"
+      ],
       "publisher": "Atlassian",
       "category": "productivity",
       "trust_level": "trusted",
       "description": "Atlassian's official MCP server covering Jira (issues, projects, sprints) and Confluence (pages, spaces, search).",
-      "tools": ["jira_search", "jira_get_issue", "jira_create_issue", "jira_update_issue", "jira_transition_issue", "jira_add_comment", "jira_list_projects", "confluence_search", "confluence_get_page", "confluence_create_page", "confluence_update_page", "confluence_get_space"],
+      "tools": [
+        "jira_search",
+        "jira_get_issue",
+        "jira_create_issue",
+        "jira_update_issue",
+        "jira_transition_issue",
+        "jira_add_comment",
+        "jira_list_projects",
+        "confluence_search",
+        "confluence_get_page",
+        "confluence_create_page",
+        "confluence_update_page",
+        "confluence_get_space"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Atlassian",
+      "issues": []
     },
-
     {
       "name": "Salesforce MCP",
-      "url_patterns": ["https://mcp.salesforce.com/mcp"],
+      "url_patterns": [
+        "https://mcp.salesforce.com/mcp"
+      ],
       "publisher": "Salesforce",
       "category": "crm",
       "trust_level": "trusted",
       "description": "Salesforce's official MCP server — SOQL queries, record CRUD, metadata, Apex tool calls.",
-      "tools": ["soql_query", "get_record", "create_record", "update_record", "delete_record", "describe_sobject", "list_sobjects", "search", "run_apex"],
+      "tools": [
+        "soql_query",
+        "get_record",
+        "create_record",
+        "update_record",
+        "delete_record",
+        "describe_sobject",
+        "list_sobjects",
+        "search",
+        "run_apex"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Salesforce",
+      "issues": []
     },
-
     {
       "name": "HubSpot MCP",
-      "url_patterns": ["https://mcp.hubspot.com/anthropic"],
+      "url_patterns": [
+        "https://mcp.hubspot.com/anthropic"
+      ],
       "publisher": "HubSpot",
       "category": "crm",
       "trust_level": "trusted",
       "description": "HubSpot's official MCP server — contacts, companies, deals, tickets, engagements.",
-      "tools": ["hubspot_list_contacts", "hubspot_get_contact", "hubspot_create_contact", "hubspot_update_contact", "hubspot_list_companies", "hubspot_list_deals", "hubspot_update_deal", "hubspot_create_engagement", "hubspot_search"],
+      "tools": [
+        "hubspot_list_contacts",
+        "hubspot_get_contact",
+        "hubspot_create_contact",
+        "hubspot_update_contact",
+        "hubspot_list_companies",
+        "hubspot_list_deals",
+        "hubspot_update_deal",
+        "hubspot_create_engagement",
+        "hubspot_search"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "HubSpot",
+      "issues": []
     },
-
     {
       "name": "Stripe MCP",
-      "url_patterns": ["https://mcp.stripe.com/", "stdio://@stripe/mcp"],
+      "url_patterns": [
+        "https://mcp.stripe.com/",
+        "stdio://@stripe/mcp"
+      ],
       "publisher": "Stripe",
       "category": "finance",
       "trust_level": "trusted",
       "description": "Stripe's official MCP server — customers, products, prices, checkout sessions, subscriptions, refunds, dispute evidence.",
-      "tools": ["create_customer", "list_customers", "create_product", "list_products", "create_price", "list_prices", "create_payment_link", "create_invoice", "list_invoices", "create_refund", "list_disputes", "search_documentation"],
+      "tools": [
+        "create_customer",
+        "list_customers",
+        "create_product",
+        "list_products",
+        "create_price",
+        "list_prices",
+        "create_payment_link",
+        "create_invoice",
+        "list_invoices",
+        "create_refund",
+        "list_disputes",
+        "search_documentation"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Stripe",
+      "issues": []
     },
-
     {
       "name": "Twilio MCP",
-      "url_patterns": ["stdio://@twilio-alpha/mcp"],
+      "url_patterns": [
+        "stdio://@twilio-alpha/mcp"
+      ],
       "publisher": "Twilio",
       "category": "communications",
       "trust_level": "trusted",
       "description": "Twilio's alpha MCP server — SMS, voice, verify, lookup, message scheduling.",
-      "tools": ["send_sms", "list_messages", "get_message", "make_call", "list_calls", "lookup_phone_number", "send_whatsapp", "verify_start", "verify_check"],
+      "tools": [
+        "send_sms",
+        "list_messages",
+        "get_message",
+        "make_call",
+        "list_calls",
+        "lookup_phone_number",
+        "send_whatsapp",
+        "verify_start",
+        "verify_check"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Twilio",
+      "issues": []
     },
-
     {
       "name": "Supabase MCP",
-      "url_patterns": ["https://mcp.supabase.com/mcp", "stdio://@supabase/mcp-server-supabase"],
+      "url_patterns": [
+        "https://mcp.supabase.com/mcp",
+        "stdio://@supabase/mcp-server-supabase"
+      ],
       "publisher": "Supabase",
       "category": "database",
       "trust_level": "trusted",
       "description": "Supabase's official MCP server — project management, SQL execution, auth user management, storage operations.",
-      "tools": ["list_projects", "get_project", "execute_sql", "apply_migration", "list_tables", "list_extensions", "list_auth_users", "get_logs", "get_project_url", "get_anon_key"],
+      "tools": [
+        "list_projects",
+        "get_project",
+        "execute_sql",
+        "apply_migration",
+        "list_tables",
+        "list_extensions",
+        "list_auth_users",
+        "get_logs",
+        "get_project_url",
+        "get_anon_key"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Supabase",
+      "issues": []
     },
-
     {
       "name": "PostgreSQL MCP",
-      "url_patterns": ["stdio://@modelcontextprotocol/server-postgres"],
+      "url_patterns": [
+        "stdio://@modelcontextprotocol/server-postgres"
+      ],
       "publisher": "modelcontextprotocol",
       "category": "database",
       "trust_level": "community",
       "description": "Community reference server for PostgreSQL — read-only SQL queries and schema inspection. Read-only by design.",
-      "tools": ["query"],
+      "tools": [
+        "query"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "medium",
+      "verified_at": "2026-04-21",
+      "source": "modelcontextprotocol",
+      "issues": []
     },
-
     {
       "name": "SQLite MCP",
-      "url_patterns": ["stdio://@modelcontextprotocol/server-sqlite"],
+      "url_patterns": [
+        "stdio://@modelcontextprotocol/server-sqlite"
+      ],
       "publisher": "modelcontextprotocol",
       "category": "database",
       "trust_level": "community",
       "description": "Community reference server for SQLite — schema inspection, SELECT, INSERT/UPDATE/DELETE, DDL, and table creation from business-insights resource prompts.",
-      "tools": ["read_query", "write_query", "create_table", "list_tables", "describe_table", "append_insight"],
+      "tools": [
+        "read_query",
+        "write_query",
+        "create_table",
+        "list_tables",
+        "describe_table",
+        "append_insight"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "medium",
+      "verified_at": "2026-04-21",
+      "source": "modelcontextprotocol",
+      "issues": []
     },
-
     {
       "name": "Redis MCP",
-      "url_patterns": ["stdio://@modelcontextprotocol/server-redis"],
+      "url_patterns": [
+        "stdio://@modelcontextprotocol/server-redis"
+      ],
       "publisher": "modelcontextprotocol",
       "category": "database",
       "trust_level": "community",
       "description": "Community reference server for Redis — key-value operations, pub/sub, data exploration.",
-      "tools": ["set", "get", "delete", "list"],
+      "tools": [
+        "set",
+        "get",
+        "delete",
+        "list"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "medium",
+      "verified_at": "2026-04-21",
+      "source": "modelcontextprotocol",
+      "issues": []
     },
-
     {
       "name": "Docker MCP",
-      "url_patterns": ["stdio://docker-mcp"],
+      "url_patterns": [
+        "stdio://docker-mcp"
+      ],
       "publisher": "Docker",
       "category": "dev_tools",
       "trust_level": "trusted",
       "description": "Docker's official MCP server — container lifecycle, image management, compose operations.",
-      "tools": ["list_containers", "create_container", "start_container", "stop_container", "remove_container", "list_images", "pull_image", "get_logs", "compose_up", "compose_down", "exec_in_container"],
+      "tools": [
+        "list_containers",
+        "create_container",
+        "start_container",
+        "stop_container",
+        "remove_container",
+        "list_images",
+        "pull_image",
+        "get_logs",
+        "compose_up",
+        "compose_down",
+        "exec_in_container"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Docker",
+      "issues": []
     },
-
     {
       "name": "Kubernetes MCP",
-      "url_patterns": ["stdio://mcp-server-kubernetes"],
+      "url_patterns": [
+        "stdio://mcp-server-kubernetes"
+      ],
       "publisher": "community",
       "category": "dev_tools",
       "trust_level": "community",
       "description": "Community-maintained Kubernetes MCP server — list resources, apply manifests, inspect pods, exec into containers, stream logs. Widely used.",
-      "tools": ["kubectl_get", "kubectl_describe", "kubectl_apply", "kubectl_delete", "kubectl_logs", "kubectl_exec", "kubectl_port_forward", "helm_list", "helm_install", "helm_upgrade", "helm_uninstall"],
+      "tools": [
+        "kubectl_get",
+        "kubectl_describe",
+        "kubectl_apply",
+        "kubectl_delete",
+        "kubectl_logs",
+        "kubectl_exec",
+        "kubectl_port_forward",
+        "helm_list",
+        "helm_install",
+        "helm_upgrade",
+        "helm_uninstall"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "medium",
+      "verified_at": "2026-04-21",
+      "source": "community",
+      "issues": []
     },
-
     {
       "name": "AWS Labs MCP (collection)",
-      "url_patterns": ["stdio://awslabs.aws-api-mcp-server", "stdio://awslabs.cost-explorer-mcp-server", "stdio://awslabs.cdk-mcp-server", "stdio://awslabs.eks-mcp-server", "stdio://awslabs.s3-mcp-server"],
+      "url_patterns": [
+        "stdio://awslabs.aws-api-mcp-server",
+        "stdio://awslabs.cost-explorer-mcp-server",
+        "stdio://awslabs.cdk-mcp-server",
+        "stdio://awslabs.eks-mcp-server",
+        "stdio://awslabs.s3-mcp-server"
+      ],
       "publisher": "AWS Labs",
       "category": "cloud",
       "trust_level": "trusted",
       "description": "AWS Labs' official family of MCP servers — general AWS API access, Cost Explorer, CDK, EKS, S3. Installed individually via uvx or pip; listed here as a single catalog entry.",
-      "tools": ["call_aws", "suggest_aws_commands", "get_cost_and_usage", "get_forecast", "lint_cdk_project", "list_clusters", "describe_cluster", "list_buckets", "get_object", "put_object", "list_objects"],
+      "tools": [
+        "call_aws",
+        "suggest_aws_commands",
+        "get_cost_and_usage",
+        "get_forecast",
+        "lint_cdk_project",
+        "list_clusters",
+        "describe_cluster",
+        "list_buckets",
+        "get_object",
+        "put_object",
+        "list_objects"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "AWS Labs",
+      "issues": []
     },
-
     {
       "name": "Cloudflare MCP",
-      "url_patterns": ["https://docs.mcp.cloudflare.com/sse", "https://builds.mcp.cloudflare.com/sse", "https://bindings.mcp.cloudflare.com/sse", "https://observability.mcp.cloudflare.com/sse"],
+      "url_patterns": [
+        "https://docs.mcp.cloudflare.com/sse",
+        "https://builds.mcp.cloudflare.com/sse",
+        "https://bindings.mcp.cloudflare.com/sse",
+        "https://observability.mcp.cloudflare.com/sse"
+      ],
       "publisher": "Cloudflare",
       "category": "cloud",
       "trust_level": "trusted",
       "description": "Cloudflare's family of hosted MCP servers — docs lookup, Workers builds, bindings management, Logs/Workers observability.",
-      "tools": ["search_cloudflare_documentation", "get_worker", "list_workers", "deploy_worker", "list_kv_namespaces", "list_r2_buckets", "list_d1_databases", "query_workers_observability", "get_worker_logs"],
+      "tools": [
+        "search_cloudflare_documentation",
+        "get_worker",
+        "list_workers",
+        "deploy_worker",
+        "list_kv_namespaces",
+        "list_r2_buckets",
+        "list_d1_databases",
+        "query_workers_observability",
+        "get_worker_logs"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Cloudflare",
+      "issues": []
     },
-
     {
       "name": "Browserbase MCP",
-      "url_patterns": ["stdio://@browserbasehq/mcp-server-browserbase", "stdio://@browserbasehq/mcp-stagehand"],
+      "url_patterns": [
+        "stdio://@browserbasehq/mcp-server-browserbase",
+        "stdio://@browserbasehq/mcp-stagehand"
+      ],
       "publisher": "Browserbase",
       "category": "automation",
       "trust_level": "trusted",
       "description": "Browserbase's official MCP server — headless browser automation via hosted Chromium. Stagehand variant adds AI-driven action planning on top.",
-      "tools": ["create_session", "navigate", "click", "type", "screenshot", "get_text", "get_html", "wait_for_element", "execute_javascript", "extract", "act", "observe"],
+      "tools": [
+        "create_session",
+        "navigate",
+        "click",
+        "type",
+        "screenshot",
+        "get_text",
+        "get_html",
+        "wait_for_element",
+        "execute_javascript",
+        "extract",
+        "act",
+        "observe"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Browserbase",
+      "issues": []
     },
-
     {
       "name": "Puppeteer MCP",
-      "url_patterns": ["stdio://@modelcontextprotocol/server-puppeteer"],
+      "url_patterns": [
+        "stdio://@modelcontextprotocol/server-puppeteer"
+      ],
       "publisher": "modelcontextprotocol",
       "category": "automation",
       "trust_level": "community",
       "description": "Community reference server for Puppeteer — local headless browser control. Lower trust than Browserbase because it executes arbitrary JS in the calling host's context.",
-      "tools": ["puppeteer_navigate", "puppeteer_screenshot", "puppeteer_click", "puppeteer_fill", "puppeteer_select", "puppeteer_hover", "puppeteer_evaluate"],
+      "tools": [
+        "puppeteer_navigate",
+        "puppeteer_screenshot",
+        "puppeteer_click",
+        "puppeteer_fill",
+        "puppeteer_select",
+        "puppeteer_hover",
+        "puppeteer_evaluate"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "medium",
+      "verified_at": "2026-04-21",
+      "source": "modelcontextprotocol",
+      "issues": []
     },
-
     {
       "name": "Playwright MCP",
-      "url_patterns": ["stdio://@playwright/mcp"],
+      "url_patterns": [
+        "stdio://@playwright/mcp"
+      ],
       "publisher": "Microsoft",
       "category": "automation",
       "trust_level": "trusted",
       "description": "Microsoft's official Playwright MCP server — cross-browser automation with accessibility-tree-aware element targeting.",
-      "tools": ["browser_navigate", "browser_click", "browser_type", "browser_snapshot", "browser_press_key", "browser_select_option", "browser_hover", "browser_take_screenshot", "browser_wait_for", "browser_close"],
+      "tools": [
+        "browser_navigate",
+        "browser_click",
+        "browser_type",
+        "browser_snapshot",
+        "browser_press_key",
+        "browser_select_option",
+        "browser_hover",
+        "browser_take_screenshot",
+        "browser_wait_for",
+        "browser_close"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Microsoft",
+      "issues": []
     },
-
     {
       "name": "Filesystem MCP",
-      "url_patterns": ["stdio://@modelcontextprotocol/server-filesystem"],
+      "url_patterns": [
+        "stdio://@modelcontextprotocol/server-filesystem"
+      ],
       "publisher": "modelcontextprotocol",
       "category": "core",
       "trust_level": "community",
       "description": "Community reference server for local filesystem access with allowlisted root directories. Operates on the host running the agent; path-traversal checks are enforced in-server.",
-      "tools": ["read_file", "write_file", "edit_file", "create_directory", "list_directory", "directory_tree", "move_file", "search_files", "get_file_info", "list_allowed_directories"],
+      "tools": [
+        "read_file",
+        "write_file",
+        "edit_file",
+        "create_directory",
+        "list_directory",
+        "directory_tree",
+        "move_file",
+        "search_files",
+        "get_file_info",
+        "list_allowed_directories"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "medium",
+      "verified_at": "2026-04-21",
+      "source": "modelcontextprotocol",
+      "issues": []
     },
-
     {
       "name": "Fetch MCP",
-      "url_patterns": ["stdio://mcp-server-fetch"],
+      "url_patterns": [
+        "stdio://mcp-server-fetch"
+      ],
       "publisher": "modelcontextprotocol",
       "category": "core",
       "trust_level": "community",
       "description": "Community reference server for HTTP fetch — retrieves a URL and returns markdown-converted content. Respects robots.txt.",
-      "tools": ["fetch"],
+      "tools": [
+        "fetch"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "medium",
+      "verified_at": "2026-04-21",
+      "source": "modelcontextprotocol",
+      "issues": []
     },
-
     {
       "name": "Memory MCP",
-      "url_patterns": ["stdio://@modelcontextprotocol/server-memory"],
+      "url_patterns": [
+        "stdio://@modelcontextprotocol/server-memory"
+      ],
       "publisher": "modelcontextprotocol",
       "category": "core",
       "trust_level": "community",
       "description": "Community reference server implementing a knowledge graph — entities, relations, observations. Persists to a local JSON file across agent sessions.",
-      "tools": ["create_entities", "create_relations", "add_observations", "delete_entities", "delete_observations", "delete_relations", "read_graph", "search_nodes", "open_nodes"],
+      "tools": [
+        "create_entities",
+        "create_relations",
+        "add_observations",
+        "delete_entities",
+        "delete_observations",
+        "delete_relations",
+        "read_graph",
+        "search_nodes",
+        "open_nodes"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "medium",
+      "verified_at": "2026-04-21",
+      "source": "modelcontextprotocol",
+      "issues": []
     },
-
     {
       "name": "Sequential Thinking MCP",
-      "url_patterns": ["stdio://@modelcontextprotocol/server-sequential-thinking"],
+      "url_patterns": [
+        "stdio://@modelcontextprotocol/server-sequential-thinking"
+      ],
       "publisher": "modelcontextprotocol",
       "category": "core",
       "trust_level": "community",
       "description": "Community reference server providing a reflective chain-of-thought scratchpad. No external effects — purely a structured-reasoning tool.",
-      "tools": ["sequentialthinking"],
+      "tools": [
+        "sequentialthinking"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "medium",
+      "verified_at": "2026-04-21",
+      "source": "modelcontextprotocol",
+      "issues": []
     },
-
     {
       "name": "Time MCP",
-      "url_patterns": ["stdio://mcp-server-time"],
+      "url_patterns": [
+        "stdio://mcp-server-time"
+      ],
       "publisher": "modelcontextprotocol",
       "category": "core",
       "trust_level": "community",
       "description": "Community reference server for time-zone conversion and current-time queries. No network access.",
-      "tools": ["get_current_time", "convert_time"],
+      "tools": [
+        "get_current_time",
+        "convert_time"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "medium",
+      "verified_at": "2026-04-21",
+      "source": "modelcontextprotocol",
+      "issues": []
     },
-
     {
       "name": "Brave Search MCP",
-      "url_patterns": ["stdio://@modelcontextprotocol/server-brave-search"],
+      "url_patterns": [
+        "stdio://@modelcontextprotocol/server-brave-search"
+      ],
       "publisher": "modelcontextprotocol",
       "category": "search",
       "trust_level": "community",
       "description": "Community reference server for Brave Search — web and local place search.",
-      "tools": ["brave_web_search", "brave_local_search"],
+      "tools": [
+        "brave_web_search",
+        "brave_local_search"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "medium",
+      "verified_at": "2026-04-21",
+      "source": "modelcontextprotocol",
+      "issues": []
     },
-
     {
       "name": "Perplexity MCP",
-      "url_patterns": ["stdio://@perplexity-ai/mcp"],
+      "url_patterns": [
+        "stdio://@perplexity-ai/mcp"
+      ],
       "publisher": "Perplexity",
       "category": "search",
       "trust_level": "trusted",
       "description": "Perplexity's official MCP server — web-backed Q&A with citations.",
-      "tools": ["perplexity_ask", "perplexity_research", "perplexity_reason"],
+      "tools": [
+        "perplexity_ask",
+        "perplexity_research",
+        "perplexity_reason"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Perplexity",
+      "issues": []
     },
-
     {
       "name": "Exa Search MCP",
-      "url_patterns": ["stdio://exa-mcp-server", "https://mcp.exa.ai"],
+      "url_patterns": [
+        "stdio://exa-mcp-server",
+        "https://mcp.exa.ai"
+      ],
       "publisher": "Exa",
       "category": "search",
       "trust_level": "trusted",
       "description": "Exa's official MCP server — neural web search, document retrieval, company research.",
-      "tools": ["web_search_exa", "research_paper_search", "company_research", "crawling", "competitor_finder", "linkedin_search"],
+      "tools": [
+        "web_search_exa",
+        "research_paper_search",
+        "company_research",
+        "crawling",
+        "competitor_finder",
+        "linkedin_search"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Exa",
+      "issues": []
     },
-
     {
       "name": "Sentry MCP",
-      "url_patterns": ["https://mcp.sentry.dev/sse"],
+      "url_patterns": [
+        "https://mcp.sentry.dev/sse"
+      ],
       "publisher": "Sentry",
       "category": "monitoring",
       "trust_level": "trusted",
       "description": "Sentry's hosted MCP server — error events, issue details, release health.",
-      "tools": ["list_issues", "get_issue", "list_events_for_issue", "search_errors", "list_projects", "list_releases", "resolve_issue"],
+      "tools": [
+        "list_issues",
+        "get_issue",
+        "list_events_for_issue",
+        "search_errors",
+        "list_projects",
+        "list_releases",
+        "resolve_issue"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Sentry",
+      "issues": []
     },
-
     {
       "name": "Zapier MCP",
-      "url_patterns": ["https://mcp.zapier.com/api/mcp/s/"],
+      "url_patterns": [
+        "https://mcp.zapier.com/api/mcp/s/"
+      ],
       "publisher": "Zapier",
       "category": "automation",
       "trust_level": "trusted",
       "description": "Zapier's hosted MCP server — per-user action catalogs covering 7,000+ integrated apps. Each user's endpoint exposes only the actions they've enabled.",
-      "tools": ["run_action", "find_action", "search_apps"],
+      "tools": [
+        "run_action",
+        "find_action",
+        "search_apps"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Zapier",
+      "issues": []
     },
-
     {
       "name": "Airtable MCP",
-      "url_patterns": ["stdio://airtable-mcp-server"],
+      "url_patterns": [
+        "stdio://airtable-mcp-server"
+      ],
       "publisher": "community",
       "category": "productivity",
       "trust_level": "community",
       "description": "Community-maintained Airtable MCP server — base, table, record CRUD via Airtable REST API.",
-      "tools": ["list_bases", "list_tables", "describe_table", "list_records", "get_record", "create_record", "update_records", "delete_records", "search_records"],
+      "tools": [
+        "list_bases",
+        "list_tables",
+        "describe_table",
+        "list_records",
+        "get_record",
+        "create_record",
+        "update_records",
+        "delete_records",
+        "search_records"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "medium",
+      "verified_at": "2026-04-21",
+      "source": "community",
+      "issues": []
     },
-
     {
       "name": "Obsidian MCP",
-      "url_patterns": ["stdio://mcp-obsidian"],
+      "url_patterns": [
+        "stdio://mcp-obsidian"
+      ],
       "publisher": "community",
       "category": "productivity",
       "trust_level": "community",
       "description": "Community-maintained Obsidian MCP server — read, write, and search notes in a local vault. Talks to the Local REST API plugin.",
-      "tools": ["list_files_in_vault", "list_files_in_dir", "get_file_contents", "append_content", "patch_content", "delete_active_file", "search"],
+      "tools": [
+        "list_files_in_vault",
+        "list_files_in_dir",
+        "get_file_contents",
+        "append_content",
+        "patch_content",
+        "delete_active_file",
+        "search"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "medium",
+      "verified_at": "2026-04-21",
+      "source": "community",
+      "issues": []
     },
-
     {
       "name": "Todoist MCP",
-      "url_patterns": ["stdio://@doist/todoist-mcp"],
+      "url_patterns": [
+        "stdio://@doist/todoist-mcp"
+      ],
       "publisher": "Doist",
       "category": "productivity",
       "trust_level": "trusted",
       "description": "Doist's official Todoist MCP server — tasks, projects, labels, sections, comments.",
-      "tools": ["todoist_create_task", "todoist_get_tasks", "todoist_update_task", "todoist_complete_task", "todoist_delete_task", "todoist_list_projects", "todoist_list_labels"],
+      "tools": [
+        "todoist_create_task",
+        "todoist_get_tasks",
+        "todoist_update_task",
+        "todoist_complete_task",
+        "todoist_delete_task",
+        "todoist_list_projects",
+        "todoist_list_labels"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Doist",
+      "issues": []
     },
-
     {
       "name": "Intercom MCP",
-      "url_patterns": ["https://mcp.intercom.com/sse"],
+      "url_patterns": [
+        "https://mcp.intercom.com/sse"
+      ],
       "publisher": "Intercom",
       "category": "communications",
       "trust_level": "trusted",
       "description": "Intercom's hosted MCP server — conversations, contacts, articles, tickets.",
-      "tools": ["search_conversations", "get_conversation", "reply_to_conversation", "list_contacts", "get_contact", "search_articles", "create_ticket"],
+      "tools": [
+        "search_conversations",
+        "get_conversation",
+        "reply_to_conversation",
+        "list_contacts",
+        "get_contact",
+        "search_articles",
+        "create_ticket"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Intercom",
+      "issues": []
     },
-
     {
       "name": "PayPal MCP",
-      "url_patterns": ["https://mcp.paypal.com/sse"],
+      "url_patterns": [
+        "https://mcp.paypal.com/sse"
+      ],
       "publisher": "PayPal",
       "category": "finance",
       "trust_level": "trusted",
       "description": "PayPal's hosted MCP server — invoices, subscriptions, orders, disputes.",
-      "tools": ["create_invoice", "list_invoices", "send_invoice", "create_subscription", "list_subscriptions", "create_order", "capture_order", "list_disputes"],
+      "tools": [
+        "create_invoice",
+        "list_invoices",
+        "send_invoice",
+        "create_subscription",
+        "list_subscriptions",
+        "create_order",
+        "capture_order",
+        "list_disputes"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "PayPal",
+      "issues": []
     },
-
     {
       "name": "Plaid MCP",
-      "url_patterns": ["https://api.dashboard.plaid.com/mcp/sse"],
+      "url_patterns": [
+        "https://api.dashboard.plaid.com/mcp/sse"
+      ],
       "publisher": "Plaid",
       "category": "finance",
       "trust_level": "trusted",
       "description": "Plaid's hosted MCP server scoped to the dashboard surface — items, accounts, products, sandbox operations.",
-      "tools": ["list_items", "get_item", "list_accounts", "get_account_balance", "list_transactions", "sandbox_item_reset", "list_institutions"],
+      "tools": [
+        "list_items",
+        "get_item",
+        "list_accounts",
+        "get_account_balance",
+        "list_transactions",
+        "sandbox_item_reset",
+        "list_institutions"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Plaid",
+      "issues": []
     },
-
     {
       "name": "ClickUp MCP",
-      "url_patterns": ["stdio://@hauptsache.net/clickup-mcp"],
+      "url_patterns": [
+        "stdio://@hauptsache.net/clickup-mcp"
+      ],
       "publisher": "community",
       "category": "productivity",
       "trust_level": "community",
       "description": "Community-maintained ClickUp MCP server — tasks, lists, spaces, time tracking.",
-      "tools": ["get_tasks", "create_task", "update_task", "delete_task", "get_lists", "create_list", "get_spaces", "get_folders", "get_time_entries", "create_time_entry"],
+      "tools": [
+        "get_tasks",
+        "create_task",
+        "update_task",
+        "delete_task",
+        "get_lists",
+        "create_list",
+        "get_spaces",
+        "get_folders",
+        "get_time_entries",
+        "create_time_entry"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "medium",
+      "verified_at": "2026-04-21",
+      "source": "community",
+      "issues": []
     },
-
     {
       "name": "YouTube Transcript MCP",
-      "url_patterns": ["stdio://@kimtaeyoon83/mcp-server-youtube-transcript"],
+      "url_patterns": [
+        "stdio://@kimtaeyoon83/mcp-server-youtube-transcript"
+      ],
       "publisher": "community",
       "category": "content",
       "trust_level": "community",
       "description": "Community-maintained server that fetches YouTube video transcripts by video ID or URL.",
-      "tools": ["get_transcript"],
+      "tools": [
+        "get_transcript"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "medium",
+      "verified_at": "2026-04-21",
+      "source": "community",
+      "issues": []
     },
-
     {
       "name": "Spotify MCP",
-      "url_patterns": ["stdio://mcp-spotify"],
+      "url_patterns": [
+        "stdio://mcp-spotify"
+      ],
       "publisher": "community",
       "category": "content",
       "trust_level": "community",
       "description": "Community-maintained Spotify MCP server — playback control, playlist management, library reads. OAuth-scoped to the user's own account.",
-      "tools": ["get_current_playback", "play", "pause", "skip_next", "skip_previous", "list_playlists", "get_playlist", "create_playlist", "add_to_playlist", "search"],
+      "tools": [
+        "get_current_playback",
+        "play",
+        "pause",
+        "skip_next",
+        "skip_previous",
+        "list_playlists",
+        "get_playlist",
+        "create_playlist",
+        "add_to_playlist",
+        "search"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "medium",
+      "verified_at": "2026-04-21",
+      "source": "community",
+      "issues": []
     },
-
     {
       "name": "Figma MCP",
-      "url_patterns": ["https://api.figma.com/v1/mcp", "stdio://figma-developer-mcp"],
+      "url_patterns": [
+        "https://api.figma.com/v1/mcp",
+        "stdio://figma-developer-mcp"
+      ],
       "publisher": "Figma",
       "category": "design",
       "trust_level": "trusted",
       "description": "Figma's Dev Mode MCP server — inspect design files, extract components, get dev resources.",
-      "tools": ["get_file", "get_file_nodes", "get_components", "get_component_sets", "get_styles", "get_code_connect", "get_dev_resources"],
+      "tools": [
+        "get_file",
+        "get_file_nodes",
+        "get_components",
+        "get_component_sets",
+        "get_styles",
+        "get_code_connect",
+        "get_dev_resources"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Figma",
+      "issues": []
     },
-
     {
       "name": "Vercel MCP",
-      "url_patterns": ["https://mcp.vercel.com"],
+      "url_patterns": [
+        "https://mcp.vercel.com"
+      ],
       "publisher": "Vercel",
       "category": "cloud",
       "trust_level": "trusted",
       "description": "Vercel's hosted MCP server — projects, deployments, logs, environment variables, domains.",
-      "tools": ["list_projects", "get_project", "list_deployments", "get_deployment", "get_deployment_logs", "list_env_vars", "create_env_var", "list_domains"],
+      "tools": [
+        "list_projects",
+        "get_project",
+        "list_deployments",
+        "get_deployment",
+        "get_deployment_logs",
+        "list_env_vars",
+        "create_env_var",
+        "list_domains"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Vercel",
+      "issues": []
     },
-
     {
       "name": "Shopify MCP",
-      "url_patterns": ["https://mcp.shopify.com/mcp"],
+      "url_patterns": [
+        "https://mcp.shopify.com/mcp"
+      ],
       "publisher": "Shopify",
       "category": "ecommerce",
       "trust_level": "trusted",
       "description": "Shopify's hosted MCP server — products, orders, customers, fulfillment, storefront operations.",
-      "tools": ["list_products", "get_product", "create_product", "update_product", "list_orders", "get_order", "fulfill_order", "list_customers", "search"],
+      "tools": [
+        "list_products",
+        "get_product",
+        "create_product",
+        "update_product",
+        "list_orders",
+        "get_order",
+        "fulfill_order",
+        "list_customers",
+        "search"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Shopify",
+      "issues": []
     },
-
     {
       "name": "Webflow MCP",
-      "url_patterns": ["https://mcp.webflow.com/sse"],
+      "url_patterns": [
+        "https://mcp.webflow.com/sse"
+      ],
       "publisher": "Webflow",
       "category": "cms",
       "trust_level": "trusted",
       "description": "Webflow's hosted MCP server — sites, collections, CMS items, pages, publishing.",
-      "tools": ["list_sites", "get_site", "list_collections", "list_collection_items", "create_collection_item", "update_collection_item", "publish_site", "list_pages"],
+      "tools": [
+        "list_sites",
+        "get_site",
+        "list_collections",
+        "list_collection_items",
+        "create_collection_item",
+        "update_collection_item",
+        "publish_site",
+        "list_pages"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Webflow",
+      "issues": []
     },
-
     {
       "name": "Everart MCP",
-      "url_patterns": ["stdio://@modelcontextprotocol/server-everart"],
+      "url_patterns": [
+        "stdio://@modelcontextprotocol/server-everart"
+      ],
       "publisher": "modelcontextprotocol",
       "category": "content",
       "trust_level": "community",
       "description": "Community reference server for Everart image generation.",
-      "tools": ["generate_image"],
+      "tools": [
+        "generate_image"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "medium",
+      "verified_at": "2026-04-21",
+      "source": "modelcontextprotocol",
+      "issues": []
     },
-
     {
       "name": "Elasticsearch MCP",
-      "url_patterns": ["stdio://@elastic/mcp-server-elasticsearch"],
+      "url_patterns": [
+        "stdio://@elastic/mcp-server-elasticsearch"
+      ],
       "publisher": "Elastic",
       "category": "database",
       "trust_level": "trusted",
       "description": "Elastic's official MCP server — index introspection, search queries, document fetch.",
-      "tools": ["list_indices", "get_mappings", "search", "get_document", "esql_query"],
+      "tools": [
+        "list_indices",
+        "get_mappings",
+        "search",
+        "get_document",
+        "esql_query"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Elastic",
+      "issues": []
     },
-
     {
       "name": "MongoDB MCP",
-      "url_patterns": ["stdio://mongodb-mcp-server"],
+      "url_patterns": [
+        "stdio://mongodb-mcp-server"
+      ],
       "publisher": "MongoDB",
       "category": "database",
       "trust_level": "trusted",
       "description": "MongoDB's official MCP server — CRUD, aggregation pipelines, index management, cluster metadata (Atlas).",
-      "tools": ["find", "aggregate", "count", "insert", "update", "delete", "list_databases", "list_collections", "create_index", "list_indexes", "atlas_list_clusters"],
+      "tools": [
+        "find",
+        "aggregate",
+        "count",
+        "insert",
+        "update",
+        "delete",
+        "list_databases",
+        "list_collections",
+        "create_index",
+        "list_indexes",
+        "atlas_list_clusters"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "MongoDB",
+      "issues": []
     },
-
     {
       "name": "Microsoft 365 MCP",
-      "url_patterns": ["stdio://@softeria/ms-365-mcp-server"],
+      "url_patterns": [
+        "stdio://@softeria/ms-365-mcp-server"
+      ],
       "publisher": "community",
       "category": "productivity",
       "trust_level": "community",
       "description": "Community-maintained Microsoft 365 MCP server — Outlook mail, calendar, OneDrive, Teams messages, Excel.",
-      "tools": ["list_messages", "send_mail", "list_events", "create_event", "list_files", "read_file", "list_chats", "send_chat_message", "read_excel", "update_excel"],
+      "tools": [
+        "list_messages",
+        "send_mail",
+        "list_events",
+        "create_event",
+        "list_files",
+        "read_file",
+        "list_chats",
+        "send_chat_message",
+        "read_excel",
+        "update_excel"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "medium",
+      "verified_at": "2026-04-21",
+      "source": "community",
+      "issues": []
     },
-
     {
       "name": "AWS KB Retrieval MCP",
-      "url_patterns": ["stdio://@modelcontextprotocol/server-aws-kb-retrieval"],
+      "url_patterns": [
+        "stdio://@modelcontextprotocol/server-aws-kb-retrieval"
+      ],
       "publisher": "modelcontextprotocol",
       "category": "cloud",
       "trust_level": "community",
       "description": "Community reference server for Amazon Bedrock Knowledge Base retrieval.",
-      "tools": ["retrieve_from_aws_kb"],
+      "tools": [
+        "retrieve_from_aws_kb"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "medium",
+      "verified_at": "2026-04-21",
+      "source": "modelcontextprotocol",
+      "issues": []
     },
-
     {
       "name": "GitLab MCP",
-      "url_patterns": ["stdio://@modelcontextprotocol/server-gitlab"],
+      "url_patterns": [
+        "stdio://@modelcontextprotocol/server-gitlab"
+      ],
       "publisher": "modelcontextprotocol",
       "category": "dev_tools",
       "trust_level": "community",
       "description": "Community reference server for GitLab — issues, merge requests, projects, files. Use the official GitLab-published server when available.",
-      "tools": ["create_or_update_file", "search_repositories", "create_repository", "get_file_contents", "push_files", "create_issue", "create_merge_request", "fork_repository", "create_branch"],
+      "tools": [
+        "create_or_update_file",
+        "search_repositories",
+        "create_repository",
+        "get_file_contents",
+        "push_files",
+        "create_issue",
+        "create_merge_request",
+        "fork_repository",
+        "create_branch"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "medium",
+      "verified_at": "2026-04-21",
+      "source": "modelcontextprotocol",
+      "issues": []
     },
-
     {
       "name": "Azure MCP (Microsoft)",
-      "url_patterns": ["stdio://@azure/mcp"],
+      "url_patterns": [
+        "stdio://@azure/mcp"
+      ],
       "publisher": "Microsoft",
       "category": "cloud",
       "trust_level": "trusted",
       "description": "Microsoft's official Azure MCP server — subscription, resource group, storage, Cosmos DB, Key Vault, Log Analytics.",
-      "tools": ["list_subscriptions", "list_resource_groups", "list_resources", "list_storage_accounts", "list_blobs", "list_cosmos_accounts", "query_cosmos", "list_key_vaults", "get_secret", "query_log_analytics"],
+      "tools": [
+        "list_subscriptions",
+        "list_resource_groups",
+        "list_resources",
+        "list_storage_accounts",
+        "list_blobs",
+        "list_cosmos_accounts",
+        "query_cosmos",
+        "list_key_vaults",
+        "get_secret",
+        "query_log_analytics"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Microsoft",
+      "issues": []
     },
-
     {
       "name": "Hugging Face MCP",
-      "url_patterns": ["https://huggingface.co/mcp"],
+      "url_patterns": [
+        "https://huggingface.co/mcp"
+      ],
       "publisher": "Hugging Face",
       "category": "ai_provider",
       "trust_level": "trusted",
       "description": "Hugging Face's hosted MCP server — model search, dataset search, Spaces tooling, inference API.",
-      "tools": ["search_models", "get_model", "search_datasets", "search_spaces", "run_space", "inference"],
+      "tools": [
+        "search_models",
+        "get_model",
+        "search_datasets",
+        "search_spaces",
+        "run_space",
+        "inference"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Hugging Face",
+      "issues": []
     },
-
     {
       "name": "Discord MCP",
-      "url_patterns": ["stdio://mcp-discord"],
+      "url_patterns": [
+        "stdio://mcp-discord"
+      ],
       "publisher": "community",
       "category": "communications",
       "trust_level": "community",
       "description": "Community-maintained Discord MCP server — guild channels, messages, member operations via Discord bot token.",
-      "tools": ["list_guilds", "list_channels", "get_channel_messages", "send_message", "edit_message", "delete_message", "list_members", "add_role", "remove_role"],
+      "tools": [
+        "list_guilds",
+        "list_channels",
+        "get_channel_messages",
+        "send_message",
+        "edit_message",
+        "delete_message",
+        "list_members",
+        "add_role",
+        "remove_role"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "medium",
+      "verified_at": "2026-04-21",
+      "source": "community",
+      "issues": []
     },
-
     {
       "name": "Sanity MCP",
-      "url_patterns": ["https://mcp.sanity.io/sse"],
+      "url_patterns": [
+        "https://mcp.sanity.io/sse"
+      ],
       "publisher": "Sanity",
       "category": "cms",
       "trust_level": "trusted",
       "description": "Sanity's hosted MCP server — GROQ queries, schema inspection, document CRUD, dataset operations.",
-      "tools": ["query", "get_document", "create_document", "update_document", "delete_document", "list_datasets", "get_schema"],
+      "tools": [
+        "query",
+        "get_document",
+        "create_document",
+        "update_document",
+        "delete_document",
+        "list_datasets",
+        "get_schema"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Sanity",
+      "issues": []
     },
-
     {
       "name": "Neon MCP",
-      "url_patterns": ["https://mcp.neon.tech/sse"],
+      "url_patterns": [
+        "https://mcp.neon.tech/sse"
+      ],
       "publisher": "Neon",
       "category": "database",
       "trust_level": "trusted",
       "description": "Neon's hosted MCP server — serverless Postgres project management, branches, databases, SQL execution.",
-      "tools": ["list_projects", "create_project", "list_branches", "create_branch", "list_databases", "run_sql", "get_connection_string"],
+      "tools": [
+        "list_projects",
+        "create_project",
+        "list_branches",
+        "create_branch",
+        "list_databases",
+        "run_sql",
+        "get_connection_string"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "Neon",
+      "issues": []
     },
-
     {
       "name": "PlanetScale MCP",
-      "url_patterns": ["stdio://@planetscale/mcp-server"],
+      "url_patterns": [
+        "stdio://@planetscale/mcp-server"
+      ],
       "publisher": "PlanetScale",
       "category": "database",
       "trust_level": "trusted",
       "description": "PlanetScale's official MCP server — database management, branch operations, schema introspection, query execution.",
-      "tools": ["list_databases", "list_branches", "create_branch", "delete_branch", "run_query", "describe_schema", "list_keyspaces"],
+      "tools": [
+        "list_databases",
+        "list_branches",
+        "create_branch",
+        "delete_branch",
+        "run_query",
+        "describe_schema",
+        "list_keyspaces"
+      ],
       "verified": true,
-      "added": "2026-04-21"
+      "added": "2026-04-21",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-04-21",
+      "source": "PlanetScale",
+      "issues": []
     }
-
-  ]
+  ],
+  "updated_at": "2026-04-21"
 }
