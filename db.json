@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated": "2026-04-21",
+  "updated": "2026-06-08",
   "source": "https://github.com/AndrewSispoidis/crawdad-mcp-db",
   "servers": [
     {
@@ -77,7 +77,7 @@
       "publisher": "modelcontextprotocol",
       "category": "productivity",
       "trust_level": "community",
-      "description": "Community reference server for Slack — list channels, post messages, fetch threads, manage users. Published under the modelcontextprotocol npm org.",
+      "description": "Community reference server for Slack \u2014 list channels, post messages, fetch threads, manage users. Published under the modelcontextprotocol npm org.",
       "tools": [
         "slack_list_channels",
         "slack_post_message",
@@ -104,7 +104,7 @@
       "publisher": "modelcontextprotocol",
       "category": "productivity",
       "trust_level": "community",
-      "description": "Community reference server for Google Drive — search files, read file contents (with Google Docs export to Markdown).",
+      "description": "Community reference server for Google Drive \u2014 search files, read file contents (with Google Docs export to Markdown).",
       "tools": [
         "search",
         "gdrive_read_file"
@@ -125,7 +125,7 @@
       "publisher": "modelcontextprotocol",
       "category": "productivity",
       "trust_level": "community",
-      "description": "Community reference server for Google Maps — geocoding, directions, place search.",
+      "description": "Community reference server for Google Maps \u2014 geocoding, directions, place search.",
       "tools": [
         "maps_geocode",
         "maps_reverse_geocode",
@@ -152,7 +152,7 @@
       "publisher": "Notion Labs",
       "category": "productivity",
       "trust_level": "trusted",
-      "description": "Notion's official MCP server — search databases, read and update pages, manage blocks, query workspace comments.",
+      "description": "Notion's official MCP server \u2014 search databases, read and update pages, manage blocks, query workspace comments.",
       "tools": [
         "API-retrieve-a-page",
         "API-patch-page",
@@ -181,7 +181,7 @@
       "publisher": "Linear",
       "category": "productivity",
       "trust_level": "trusted",
-      "description": "Linear's official hosted MCP server — issues, projects, cycles, teams, comments.",
+      "description": "Linear's official hosted MCP server \u2014 issues, projects, cycles, teams, comments.",
       "tools": [
         "list_issues",
         "get_issue",
@@ -211,7 +211,7 @@
       "publisher": "Asana",
       "category": "productivity",
       "trust_level": "trusted",
-      "description": "Asana's official MCP server — tasks, projects, workspaces, portfolios.",
+      "description": "Asana's official MCP server \u2014 tasks, projects, workspaces, portfolios.",
       "tools": [
         "asana_list_workspaces",
         "asana_search_tasks",
@@ -270,7 +270,7 @@
       "publisher": "Salesforce",
       "category": "crm",
       "trust_level": "trusted",
-      "description": "Salesforce's official MCP server — SOQL queries, record CRUD, metadata, Apex tool calls.",
+      "description": "Salesforce's official MCP server \u2014 SOQL queries, record CRUD, metadata, Apex tool calls.",
       "tools": [
         "soql_query",
         "get_record",
@@ -298,7 +298,7 @@
       "publisher": "HubSpot",
       "category": "crm",
       "trust_level": "trusted",
-      "description": "HubSpot's official MCP server — contacts, companies, deals, tickets, engagements.",
+      "description": "HubSpot's official MCP server \u2014 contacts, companies, deals, tickets, engagements.",
       "tools": [
         "hubspot_list_contacts",
         "hubspot_get_contact",
@@ -327,7 +327,7 @@
       "publisher": "Stripe",
       "category": "finance",
       "trust_level": "trusted",
-      "description": "Stripe's official MCP server — customers, products, prices, checkout sessions, subscriptions, refunds, dispute evidence.",
+      "description": "Stripe's official MCP server \u2014 customers, products, prices, checkout sessions, subscriptions, refunds, dispute evidence.",
       "tools": [
         "create_customer",
         "list_customers",
@@ -358,7 +358,7 @@
       "publisher": "Twilio",
       "category": "communications",
       "trust_level": "trusted",
-      "description": "Twilio's alpha MCP server — SMS, voice, verify, lookup, message scheduling.",
+      "description": "Twilio's alpha MCP server \u2014 SMS, voice, verify, lookup, message scheduling.",
       "tools": [
         "send_sms",
         "list_messages",
@@ -387,7 +387,7 @@
       "publisher": "Supabase",
       "category": "database",
       "trust_level": "trusted",
-      "description": "Supabase's official MCP server — project management, SQL execution, auth user management, storage operations.",
+      "description": "Supabase's official MCP server \u2014 project management, SQL execution, auth user management, storage operations.",
       "tools": [
         "list_projects",
         "get_project",
@@ -416,7 +416,7 @@
       "publisher": "modelcontextprotocol",
       "category": "database",
       "trust_level": "community",
-      "description": "Community reference server for PostgreSQL — read-only SQL queries and schema inspection. Read-only by design.",
+      "description": "Community reference server for PostgreSQL \u2014 read-only SQL queries and schema inspection. Read-only by design.",
       "tools": [
         "query"
       ],
@@ -436,7 +436,7 @@
       "publisher": "modelcontextprotocol",
       "category": "database",
       "trust_level": "community",
-      "description": "Community reference server for SQLite — schema inspection, SELECT, INSERT/UPDATE/DELETE, DDL, and table creation from business-insights resource prompts.",
+      "description": "Community reference server for SQLite \u2014 schema inspection, SELECT, INSERT/UPDATE/DELETE, DDL, and table creation from business-insights resource prompts.",
       "tools": [
         "read_query",
         "write_query",
@@ -461,7 +461,7 @@
       "publisher": "modelcontextprotocol",
       "category": "database",
       "trust_level": "community",
-      "description": "Community reference server for Redis — key-value operations, pub/sub, data exploration.",
+      "description": "Community reference server for Redis \u2014 key-value operations, pub/sub, data exploration.",
       "tools": [
         "set",
         "get",
@@ -484,7 +484,7 @@
       "publisher": "Docker",
       "category": "dev_tools",
       "trust_level": "trusted",
-      "description": "Docker's official MCP server — container lifecycle, image management, compose operations.",
+      "description": "Docker's official MCP server \u2014 container lifecycle, image management, compose operations.",
       "tools": [
         "list_containers",
         "create_container",
@@ -514,7 +514,7 @@
       "publisher": "community",
       "category": "dev_tools",
       "trust_level": "community",
-      "description": "Community-maintained Kubernetes MCP server — list resources, apply manifests, inspect pods, exec into containers, stream logs. Widely used.",
+      "description": "Community-maintained Kubernetes MCP server \u2014 list resources, apply manifests, inspect pods, exec into containers, stream logs. Widely used.",
       "tools": [
         "kubectl_get",
         "kubectl_describe",
@@ -548,7 +548,7 @@
       "publisher": "AWS Labs",
       "category": "cloud",
       "trust_level": "trusted",
-      "description": "AWS Labs' official family of MCP servers — general AWS API access, Cost Explorer, CDK, EKS, S3. Installed individually via uvx or pip; listed here as a single catalog entry.",
+      "description": "AWS Labs' official family of MCP servers \u2014 general AWS API access, Cost Explorer, CDK, EKS, S3. Installed individually via uvx or pip; listed here as a single catalog entry.",
       "tools": [
         "call_aws",
         "suggest_aws_commands",
@@ -581,7 +581,7 @@
       "publisher": "Cloudflare",
       "category": "cloud",
       "trust_level": "trusted",
-      "description": "Cloudflare's family of hosted MCP servers — docs lookup, Workers builds, bindings management, Logs/Workers observability.",
+      "description": "Cloudflare's family of hosted MCP servers \u2014 docs lookup, Workers builds, bindings management, Logs/Workers observability.",
       "tools": [
         "search_cloudflare_documentation",
         "get_worker",
@@ -610,7 +610,7 @@
       "publisher": "Browserbase",
       "category": "automation",
       "trust_level": "trusted",
-      "description": "Browserbase's official MCP server — headless browser automation via hosted Chromium. Stagehand variant adds AI-driven action planning on top.",
+      "description": "Browserbase's official MCP server \u2014 headless browser automation via hosted Chromium. Stagehand variant adds AI-driven action planning on top.",
       "tools": [
         "create_session",
         "navigate",
@@ -641,7 +641,7 @@
       "publisher": "modelcontextprotocol",
       "category": "automation",
       "trust_level": "community",
-      "description": "Community reference server for Puppeteer — local headless browser control. Lower trust than Browserbase because it executes arbitrary JS in the calling host's context.",
+      "description": "Community reference server for Puppeteer \u2014 local headless browser control. Lower trust than Browserbase because it executes arbitrary JS in the calling host's context.",
       "tools": [
         "puppeteer_navigate",
         "puppeteer_screenshot",
@@ -667,7 +667,7 @@
       "publisher": "Microsoft",
       "category": "automation",
       "trust_level": "trusted",
-      "description": "Microsoft's official Playwright MCP server — cross-browser automation with accessibility-tree-aware element targeting.",
+      "description": "Microsoft's official Playwright MCP server \u2014 cross-browser automation with accessibility-tree-aware element targeting.",
       "tools": [
         "browser_navigate",
         "browser_click",
@@ -725,7 +725,7 @@
       "publisher": "modelcontextprotocol",
       "category": "core",
       "trust_level": "community",
-      "description": "Community reference server for HTTP fetch — retrieves a URL and returns markdown-converted content. Respects robots.txt.",
+      "description": "Community reference server for HTTP fetch \u2014 retrieves a URL and returns markdown-converted content. Respects robots.txt.",
       "tools": [
         "fetch"
       ],
@@ -745,7 +745,7 @@
       "publisher": "modelcontextprotocol",
       "category": "core",
       "trust_level": "community",
-      "description": "Community reference server implementing a knowledge graph — entities, relations, observations. Persists to a local JSON file across agent sessions.",
+      "description": "Community reference server implementing a knowledge graph \u2014 entities, relations, observations. Persists to a local JSON file across agent sessions.",
       "tools": [
         "create_entities",
         "create_relations",
@@ -773,7 +773,7 @@
       "publisher": "modelcontextprotocol",
       "category": "core",
       "trust_level": "community",
-      "description": "Community reference server providing a reflective chain-of-thought scratchpad. No external effects — purely a structured-reasoning tool.",
+      "description": "Community reference server providing a reflective chain-of-thought scratchpad. No external effects \u2014 purely a structured-reasoning tool.",
       "tools": [
         "sequentialthinking"
       ],
@@ -814,7 +814,7 @@
       "publisher": "modelcontextprotocol",
       "category": "search",
       "trust_level": "community",
-      "description": "Community reference server for Brave Search — web and local place search.",
+      "description": "Community reference server for Brave Search \u2014 web and local place search.",
       "tools": [
         "brave_web_search",
         "brave_local_search"
@@ -835,7 +835,7 @@
       "publisher": "Perplexity",
       "category": "search",
       "trust_level": "trusted",
-      "description": "Perplexity's official MCP server — web-backed Q&A with citations.",
+      "description": "Perplexity's official MCP server \u2014 web-backed Q&A with citations.",
       "tools": [
         "perplexity_ask",
         "perplexity_research",
@@ -858,7 +858,7 @@
       "publisher": "Exa",
       "category": "search",
       "trust_level": "trusted",
-      "description": "Exa's official MCP server — neural web search, document retrieval, company research.",
+      "description": "Exa's official MCP server \u2014 neural web search, document retrieval, company research.",
       "tools": [
         "web_search_exa",
         "research_paper_search",
@@ -883,7 +883,7 @@
       "publisher": "Sentry",
       "category": "monitoring",
       "trust_level": "trusted",
-      "description": "Sentry's hosted MCP server — error events, issue details, release health.",
+      "description": "Sentry's hosted MCP server \u2014 error events, issue details, release health.",
       "tools": [
         "list_issues",
         "get_issue",
@@ -909,7 +909,7 @@
       "publisher": "Zapier",
       "category": "automation",
       "trust_level": "trusted",
-      "description": "Zapier's hosted MCP server — per-user action catalogs covering 7,000+ integrated apps. Each user's endpoint exposes only the actions they've enabled.",
+      "description": "Zapier's hosted MCP server \u2014 per-user action catalogs covering 7,000+ integrated apps. Each user's endpoint exposes only the actions they've enabled.",
       "tools": [
         "run_action",
         "find_action",
@@ -931,7 +931,7 @@
       "publisher": "community",
       "category": "productivity",
       "trust_level": "community",
-      "description": "Community-maintained Airtable MCP server — base, table, record CRUD via Airtable REST API.",
+      "description": "Community-maintained Airtable MCP server \u2014 base, table, record CRUD via Airtable REST API.",
       "tools": [
         "list_bases",
         "list_tables",
@@ -959,7 +959,7 @@
       "publisher": "community",
       "category": "productivity",
       "trust_level": "community",
-      "description": "Community-maintained Obsidian MCP server — read, write, and search notes in a local vault. Talks to the Local REST API plugin.",
+      "description": "Community-maintained Obsidian MCP server \u2014 read, write, and search notes in a local vault. Talks to the Local REST API plugin.",
       "tools": [
         "list_files_in_vault",
         "list_files_in_dir",
@@ -985,7 +985,7 @@
       "publisher": "Doist",
       "category": "productivity",
       "trust_level": "trusted",
-      "description": "Doist's official Todoist MCP server — tasks, projects, labels, sections, comments.",
+      "description": "Doist's official Todoist MCP server \u2014 tasks, projects, labels, sections, comments.",
       "tools": [
         "todoist_create_task",
         "todoist_get_tasks",
@@ -1011,7 +1011,7 @@
       "publisher": "Intercom",
       "category": "communications",
       "trust_level": "trusted",
-      "description": "Intercom's hosted MCP server — conversations, contacts, articles, tickets.",
+      "description": "Intercom's hosted MCP server \u2014 conversations, contacts, articles, tickets.",
       "tools": [
         "search_conversations",
         "get_conversation",
@@ -1037,7 +1037,7 @@
       "publisher": "PayPal",
       "category": "finance",
       "trust_level": "trusted",
-      "description": "PayPal's hosted MCP server — invoices, subscriptions, orders, disputes.",
+      "description": "PayPal's hosted MCP server \u2014 invoices, subscriptions, orders, disputes.",
       "tools": [
         "create_invoice",
         "list_invoices",
@@ -1064,7 +1064,7 @@
       "publisher": "Plaid",
       "category": "finance",
       "trust_level": "trusted",
-      "description": "Plaid's hosted MCP server scoped to the dashboard surface — items, accounts, products, sandbox operations.",
+      "description": "Plaid's hosted MCP server scoped to the dashboard surface \u2014 items, accounts, products, sandbox operations.",
       "tools": [
         "list_items",
         "get_item",
@@ -1090,7 +1090,7 @@
       "publisher": "community",
       "category": "productivity",
       "trust_level": "community",
-      "description": "Community-maintained ClickUp MCP server — tasks, lists, spaces, time tracking.",
+      "description": "Community-maintained ClickUp MCP server \u2014 tasks, lists, spaces, time tracking.",
       "tools": [
         "get_tasks",
         "create_task",
@@ -1139,7 +1139,7 @@
       "publisher": "community",
       "category": "content",
       "trust_level": "community",
-      "description": "Community-maintained Spotify MCP server — playback control, playlist management, library reads. OAuth-scoped to the user's own account.",
+      "description": "Community-maintained Spotify MCP server \u2014 playback control, playlist management, library reads. OAuth-scoped to the user's own account.",
       "tools": [
         "get_current_playback",
         "play",
@@ -1169,7 +1169,7 @@
       "publisher": "Figma",
       "category": "design",
       "trust_level": "trusted",
-      "description": "Figma's Dev Mode MCP server — inspect design files, extract components, get dev resources.",
+      "description": "Figma's Dev Mode MCP server \u2014 inspect design files, extract components, get dev resources.",
       "tools": [
         "get_file",
         "get_file_nodes",
@@ -1195,7 +1195,7 @@
       "publisher": "Vercel",
       "category": "cloud",
       "trust_level": "trusted",
-      "description": "Vercel's hosted MCP server — projects, deployments, logs, environment variables, domains.",
+      "description": "Vercel's hosted MCP server \u2014 projects, deployments, logs, environment variables, domains.",
       "tools": [
         "list_projects",
         "get_project",
@@ -1222,7 +1222,7 @@
       "publisher": "Shopify",
       "category": "ecommerce",
       "trust_level": "trusted",
-      "description": "Shopify's hosted MCP server — products, orders, customers, fulfillment, storefront operations.",
+      "description": "Shopify's hosted MCP server \u2014 products, orders, customers, fulfillment, storefront operations.",
       "tools": [
         "list_products",
         "get_product",
@@ -1250,7 +1250,7 @@
       "publisher": "Webflow",
       "category": "cms",
       "trust_level": "trusted",
-      "description": "Webflow's hosted MCP server — sites, collections, CMS items, pages, publishing.",
+      "description": "Webflow's hosted MCP server \u2014 sites, collections, CMS items, pages, publishing.",
       "tools": [
         "list_sites",
         "get_site",
@@ -1297,7 +1297,7 @@
       "publisher": "Elastic",
       "category": "database",
       "trust_level": "trusted",
-      "description": "Elastic's official MCP server — index introspection, search queries, document fetch.",
+      "description": "Elastic's official MCP server \u2014 index introspection, search queries, document fetch.",
       "tools": [
         "list_indices",
         "get_mappings",
@@ -1321,7 +1321,7 @@
       "publisher": "MongoDB",
       "category": "database",
       "trust_level": "trusted",
-      "description": "MongoDB's official MCP server — CRUD, aggregation pipelines, index management, cluster metadata (Atlas).",
+      "description": "MongoDB's official MCP server \u2014 CRUD, aggregation pipelines, index management, cluster metadata (Atlas).",
       "tools": [
         "find",
         "aggregate",
@@ -1351,7 +1351,7 @@
       "publisher": "community",
       "category": "productivity",
       "trust_level": "community",
-      "description": "Community-maintained Microsoft 365 MCP server — Outlook mail, calendar, OneDrive, Teams messages, Excel.",
+      "description": "Community-maintained Microsoft 365 MCP server \u2014 Outlook mail, calendar, OneDrive, Teams messages, Excel.",
       "tools": [
         "list_messages",
         "send_mail",
@@ -1400,7 +1400,7 @@
       "publisher": "modelcontextprotocol",
       "category": "dev_tools",
       "trust_level": "community",
-      "description": "Community reference server for GitLab — issues, merge requests, projects, files. Use the official GitLab-published server when available.",
+      "description": "Community reference server for GitLab \u2014 issues, merge requests, projects, files. Use the official GitLab-published server when available.",
       "tools": [
         "create_or_update_file",
         "search_repositories",
@@ -1428,7 +1428,7 @@
       "publisher": "Microsoft",
       "category": "cloud",
       "trust_level": "trusted",
-      "description": "Microsoft's official Azure MCP server — subscription, resource group, storage, Cosmos DB, Key Vault, Log Analytics.",
+      "description": "Microsoft's official Azure MCP server \u2014 subscription, resource group, storage, Cosmos DB, Key Vault, Log Analytics.",
       "tools": [
         "list_subscriptions",
         "list_resource_groups",
@@ -1457,7 +1457,7 @@
       "publisher": "Hugging Face",
       "category": "ai_provider",
       "trust_level": "trusted",
-      "description": "Hugging Face's hosted MCP server — model search, dataset search, Spaces tooling, inference API.",
+      "description": "Hugging Face's hosted MCP server \u2014 model search, dataset search, Spaces tooling, inference API.",
       "tools": [
         "search_models",
         "get_model",
@@ -1482,7 +1482,7 @@
       "publisher": "community",
       "category": "communications",
       "trust_level": "community",
-      "description": "Community-maintained Discord MCP server — guild channels, messages, member operations via Discord bot token.",
+      "description": "Community-maintained Discord MCP server \u2014 guild channels, messages, member operations via Discord bot token.",
       "tools": [
         "list_guilds",
         "list_channels",
@@ -1510,7 +1510,7 @@
       "publisher": "Sanity",
       "category": "cms",
       "trust_level": "trusted",
-      "description": "Sanity's hosted MCP server — GROQ queries, schema inspection, document CRUD, dataset operations.",
+      "description": "Sanity's hosted MCP server \u2014 GROQ queries, schema inspection, document CRUD, dataset operations.",
       "tools": [
         "query",
         "get_document",
@@ -1536,7 +1536,7 @@
       "publisher": "Neon",
       "category": "database",
       "trust_level": "trusted",
-      "description": "Neon's hosted MCP server — serverless Postgres project management, branches, databases, SQL execution.",
+      "description": "Neon's hosted MCP server \u2014 serverless Postgres project management, branches, databases, SQL execution.",
       "tools": [
         "list_projects",
         "create_project",
@@ -1562,7 +1562,7 @@
       "publisher": "PlanetScale",
       "category": "database",
       "trust_level": "trusted",
-      "description": "PlanetScale's official MCP server — database management, branch operations, schema introspection, query execution.",
+      "description": "PlanetScale's official MCP server \u2014 database management, branch operations, schema introspection, query execution.",
       "tools": [
         "list_databases",
         "list_branches",
@@ -1579,7 +1579,29 @@
       "verified_at": "2026-04-21",
       "source": "PlanetScale",
       "issues": []
+    },
+    {
+      "name": "TWZRD Agent Intel",
+      "url_patterns": [
+        "https://intel.twzrd.xyz/mcp"
+      ],
+      "publisher": "TWZRD",
+      "category": "blockchain",
+      "trust_level": "community",
+      "description": "Solana-native MCP server for AI agent trust scoring. Scores agent wallets by on-chain activity, verifies identity before x402 micropayments, issues signed V5 trust receipts.",
+      "tools": [
+        "score_agent",
+        "preflight_check",
+        "get_trust_receipt"
+      ],
+      "verified": true,
+      "added": "2026-06-08",
+      "status": "known",
+      "risk_level": "low",
+      "verified_at": "2026-06-08",
+      "source": "https://intel.twzrd.xyz",
+      "issues": []
     }
   ],
-  "updated_at": "2026-04-21"
+  "updated_at": "2026-06-08T00:00:00Z"
 }
